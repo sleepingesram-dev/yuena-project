@@ -1,4 +1,2 @@
 User-agent: *
-Allow: /
-
-Sitemap: https://sleepingesram-dev.github.io/yuena-project/sitemap.xml
+Disallow:
